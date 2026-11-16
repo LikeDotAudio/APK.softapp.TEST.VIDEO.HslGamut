@@ -1,0 +1,10 @@
+{
+  "name": "Lightness & Saturation HSL Scope",
+  "icon": "\ud83c\udfa8",
+  "group": "Test & Measurement",
+  "subGroup": "Gamut & Color",
+  "description": "2D polar HSL color distribution scope mapping hue angle, saturation radius, and lightness density.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.HslGamut/index.html",
+  "topic": "APK.audio/Test/HslGamut",
+  "autostart": false
+}
